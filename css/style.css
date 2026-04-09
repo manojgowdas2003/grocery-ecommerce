@@ -1,0 +1,280 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial;
+    background: #f1f3f6;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(19,25,33,0.95);
+    backdrop-filter: blur(10px);
+    color: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #84c225;
+}
+
+.navbar input {
+    width: 35%;
+    height: 50px;
+    padding: 10px 14px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+.navbar-right button {
+    background: #84c225;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navbar-right button:hover {
+    background: #6da81f;
+}
+
+/*tittle */
+
+.hero-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 45px;
+    font-weight: 600;
+    color: #014705;
+}
+
+/* ================= BANNER ================= */
+.banner-slider {
+    padding: 20px;
+}
+
+.banner-slider img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 15px;
+    position: relative;
+    top: -10px;
+}
+
+/* ================= PRODUCTS ================= */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 25px;
+}
+
+/* ================= CARD ================= */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+/* TITLE */
+.card h3 {
+    margin: 10px 0;
+}
+
+/* PRICE */
+.price {
+    color: #2e7d32;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.card button {
+    background: linear-gradient(45deg, #84c225, #6da81f);
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    transform: scale(1.05);
+}
+
+/* ================= FLOATING CART ================= */
+.floating-cart {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #84c225;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.floating-cart:hover {
+    transform: scale(1.1);
+}
+
+/* ================= CATEGORY ================= */
+.categories {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.category {
+    padding: 10px 18px;
+    border-radius: 25px;
+    background: white;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.category:hover {
+    background: #84c225;
+    color: white;
+}
+
+.section-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+}
+
+
+/* CART BADGE */
+.cart-wrapper {
+    position: relative;
+    cursor: pointer;
+    padding: 8px 14px;
+    background: #c8e0a4;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 3px 6px;
+    border-radius: 50%;
+}
+
+/* BUTTON CLICK ANIMATION */
+.card button:active {
+    transform: scale(0.95);
+}
+
+/* SUCCESS POPUP */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #323232;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.toast.show {
+    opacity: 1;
+}
+
+/* RIGHT SIDE */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* USER BOX */
+.user-box {
+    background: #1f2937;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* DROPDOWN */
+.user-menu {
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    width: 160px;
+    z-index: 999;
+}
+
+/* FIX TEXT COLOR 👇 */
+.user-menu p {
+    margin: 0;
+    padding: 10px;
+    cursor: pointer;
+    color: #333; /* ✅ ADD THIS */
+    font-size: 14px;
+}
+
+.user-menu p:hover {
+    background: #f5f5f5;
+}

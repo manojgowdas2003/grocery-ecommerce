@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+}
+
+.title {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.address-container {
+    width: 40%;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.address-container input,
+.address-container textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.address-container textarea {
+    resize: none;
+    height: 80px;
+}
+
+.place-btn {
+    padding: 12px;
+    background: #84c225;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.place-btn:hover {
+    background: #6da81f;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
