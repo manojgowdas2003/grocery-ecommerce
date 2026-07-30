@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Create Account - Grocery Store</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT -->
+
+    <div class="left">
+
+        <h1>🛒 Grocery Store</h1>
+
+        <p>
+
+            Join our Grocery Family
+
+            <br><br>
+
+            Order Fresh Fruits,
+
+            Vegetables,
+
+            Groceries and more
+
+            delivered to your doorstep.
+
+        </p>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right">
+
+        <div class="form-box">
+
+            <h2>Create Account</h2>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name">
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                    type="email"
+                    id="regEmail"
+                    placeholder="Email Address">
+
+            </div>
+
+            <div
+            class="input-group"
+            style="position:relative;">
+
+                <input
+                    type="password"
+                    id="regPassword"
+                    placeholder="Password">
+
+                <i
+                class="fa-solid fa-eye"
+
+                onclick="togglePassword('regPassword')"
+
+                style="
+                position:absolute;
+                right:15px;
+                top:16px;
+                cursor:pointer;">
+                </i>
+
+            </div>
+
+            <div
+            class="input-group"
+            style="position:relative;">
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password">
+
+                <i
+                class="fa-solid fa-eye"
+
+                onclick="togglePassword('confirmPassword')"
+
+                style="
+                position:absolute;
+                right:15px;
+                top:16px;
+                cursor:pointer;">
+                </i>
+
+            </div>
+
+            <button
+
+                class="btn"
+
+                onclick="validateRegister()">
+
+                Create Account
+
+            </button>
+
+            <div class="bottom-text">
+
+                Already have an account?
+
+                <a href="login.html">
+
+                    Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="js/auth.js"></script>
+<script>
+
+function togglePassword(id){
+
+    let input=document.getElementById(id);
+
+    input.type=
+        input.type==="password"
+        ?"text"
+        :"password";
+
+}
+
+function validateRegister(){
+
+    let pass=
+        document.getElementById("regPassword").value;
+
+    let confirm=
+        document.getElementById("confirmPassword").value;
+
+    if(pass!==confirm){
+
+        alert("Passwords do not match!");
+
+        return;
+
+    }
+
+    register();
+
+}
+
+</script>
+
+</body>
+
+</html>

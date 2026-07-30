@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<div class="sidebar">
+
+    <h2>🛒 Grocery</h2>
+
+    <ul>
+
+        <li class="active">🏠 Dashboard</li>
+
+        <li onclick="window.location.href='admin.html'">
+            📦 Products
+        </li>
+
+        <li onclick="window.location.href='admin-orders.html'">
+            🛍 Orders
+        </li>
+
+        <li>👥 Customers</li>
+
+        <li>📊 Reports</li>
+
+        <li onclick="logout()">
+            🚪 Logout
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- ================= MAIN ================= -->
+
+<div class="main">
+
+    <!-- TOP BAR -->
+
+    <div class="topbar">
+
+        <h1>Dashboard</h1>
+
+        <div class="admin-user">
+            👤 Admin
+        </div>
+
+    </div>
+
+    <!-- ================= DASHBOARD CARDS ================= -->
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Total Products</h3>
+
+            <h1 id="total-products">0</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Orders</h3>
+
+            <h1 id="total-orders">0</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Users</h3>
+
+            <h1 id="total-users">0</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Revenue</h3>
+
+            <h1 id="total-revenue">₹0</h1>
+
+        </div>
+
+    </div>
+
+    <!-- ================= RECENT ORDERS ================= -->
+
+    <h2 style="margin-top:40px;">
+        📦 Recent Orders
+    </h2>
+
+    <table class="recent-table">
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+
+                <th>Customer</th>
+
+                <th>Product</th>
+
+                <th>Quantity</th>
+
+                <th>Total</th>
+
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="recent-orders">
+
+        </tbody>
+
+    </table>
+
+    <!-- ================= LOW STOCK ================= -->
+
+    <h2 style="margin-top:40px;">
+        ⚠ Low Stock Products
+    </h2>
+
+    <table class="recent-table">
+
+        <thead>
+
+            <tr>
+
+                <th>Product</th>
+
+                <th>Price</th>
+
+                <th>Stock</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="low-stock">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<!-- ================= JS ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

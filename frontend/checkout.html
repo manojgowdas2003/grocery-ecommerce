@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Fresh Basket</title>
+    <link rel="stylesheet" href="./css/checkout.css">
+
+</head>
+<body>
+
+<div class="checkout-container">
+
+    <!-- Left Section -->
+    <div class="left-section">
+
+        <div class="card">
+            <h2>📍 Delivery Address</h2>
+
+            <div id="addressContainer">
+                Loading address...
+            </div>
+
+            <button id="editBtn">
+                Edit Address
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+
+        <div class="card">
+
+            <h2>Order Summary</h2>
+
+            <div id="orderItems">
+
+            </div>
+
+            <hr>
+
+            <div class="price-row">
+                <span>Total Items</span>
+                <span id="totalItems">0</span>
+            </div>
+
+            <div class="price-row">
+                <span>Total Price</span>
+                <span id="totalPrice">₹0</span>
+            </div>
+
+            <button id="paymentBtn">
+                Continue to Payment
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

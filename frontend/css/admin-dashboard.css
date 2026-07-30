@@ -1,0 +1,285 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    display:flex;
+
+    background:#f4f6f9;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+    width:250px;
+
+    height:100vh;
+
+    background:#1e293b;
+
+    color:white;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    padding:30px 20px;
+}
+
+.sidebar h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#84c225;
+}
+
+.sidebar ul{
+
+    list-style:none;
+}
+
+.sidebar ul li{
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.sidebar ul li:hover{
+
+    background:#84c225;
+}
+
+.active{
+
+    background:#84c225;
+}
+
+/* MAIN */
+
+.main{
+
+    margin-left:250px;
+
+    width:calc(100% - 250px);
+
+    padding:30px;
+}
+
+/* TOPBAR */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+}
+
+.admin-user{
+
+    background:white;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+/* DASHBOARD CARDS */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+}
+
+.card h3{
+
+    color:#555;
+
+    margin-bottom:15px;
+}
+
+.card h1{
+
+    color:#84c225;
+
+    font-size:42px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.cards{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.sidebar{
+
+width:80px;
+
+}
+
+.sidebar h2{
+
+display:none;
+
+}
+
+.sidebar li{
+
+font-size:12px;
+
+}
+
+.main{
+
+margin-left:80px;
+
+width:calc(100% - 80px);
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/* ================= RECENT ORDERS ================= */
+
+.recent-table{
+
+    width:100%;
+
+    margin-top:20px;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.recent-table th{
+
+    background:#84c225;
+
+    color:white;
+
+    padding:15px;
+}
+
+.recent-table td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid #eee;
+}
+
+.recent-table tr:hover{
+
+    background:#f7f7f7;
+}
+
+.low-stock-card{
+
+    background:white;
+
+    margin-top:20px;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:15px;
+
+}
+
+.low-stock-card h3{
+
+    color:#333;
+
+}
+
+.stock-red{
+
+    color:red;
+
+    font-weight:bold;
+
+}
+
+.stock-orange{
+
+    color:orange;
+
+    font-weight:bold;
+
+}

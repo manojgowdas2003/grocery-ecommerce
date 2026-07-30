@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Address | Fresh Basket</title>
+
+    <link rel="stylesheet" href="css/address.css">
+</head>
+<body>
+
+<div class="address-container">
+
+    <div class="address-card">
+
+        <h2>📍 Delivery Address</h2>
+        <p class="subtitle">Please enter your delivery details</p>
+
+        <form id="addressForm">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input type="text" id="mobileNumber" placeholder="10-digit mobile number" required>
+            </div>
+
+            <div class="input-group">
+                <label>House No / Flat</label>
+                <input type="text" id="houseNo" placeholder="House No / Flat No" required>
+            </div>
+
+            <div class="input-group">
+                <label>Area / Street</label>
+                <input type="text" id="area" placeholder="Area / Street" required>
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+                    <label>City</label>
+                    <input type="text" id="city" placeholder="City" required>
+                </div>
+
+                <div class="input-group">
+                    <label>State</label>
+                    <input type="text" id="state" placeholder="State" required>
+                </div>
+
+            </div>
+
+            <div class="input-group">
+                <label>Pincode</label>
+                <input type="text" id="pincode" placeholder="Pincode" required>
+            </div>
+
+            <button type="submit">
+                Save Address
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="js/address.js"></script>
+
+</body>
+</html>

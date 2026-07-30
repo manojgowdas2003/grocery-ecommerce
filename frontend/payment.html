@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | Fresh Basket</title>
+
+    <link rel="stylesheet" href="css/payment.css">
+</head>
+<body>
+
+<div class="payment-container">
+
+    <div class="payment-card">
+
+        <h2>Select Payment Method</h2>
+
+        <div class="payment-option">
+            <input type="radio" name="payment" value="Cash on Delivery" checked>
+            <label>Cash on Delivery</label>
+        </div>
+
+        <div class="payment-option">
+            <input type="radio" name="payment" value="UPI">
+            <label>UPI</label>
+        </div>
+
+        <div class="payment-option">
+            <input type="radio" name="payment" value="Debit Card">
+            <label>Debit / Credit Card</label>
+        </div>
+
+        <div class="payment-option">
+            <input type="radio" name="payment" value="Net Banking">
+            <label>Net Banking</label>
+        </div>
+
+        <button id="placeOrderBtn">
+            Place Order
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/payment.js"></script>
+
+</body>
+</html>

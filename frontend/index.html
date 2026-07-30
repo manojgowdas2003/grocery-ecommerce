@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html>
+<head>
+    33<title>Grocery Store</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= TOP BAR ================= -->
++'7'
+<div class="top-bar">
+ 
+    <div class="top-left">
+        🚚 Free Delivery on Orders Above ₹499
+    </div>
+
+    <div class="top-right">
+        📞 +91 98765 43210 | 24×7 Customer Support
+    </div>
+
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<div class="navbar"> 
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+        <img src="images/logo.png" alt="Logo">
+
+        <div>
+
+            <h2>FreshBasket</h2>
+
+            <span>Fresh Grocery Store</span>
+
+        </div>
+
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="#">Categories</a></li>
+
+    <li><a href="#">Offers</a></li>
+
+    <li><a href="#">About</a></li>
+
+    <li><a href="#">Contact</a></li>
+
+    <li id="admin-nav" style="display:none;">
+        <a href="admin.html">
+            <i class="fa-solid fa-user-shield"></i>
+            Admin
+        </a>
+    </li>
+
+</ul>
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search for Fruits, Vegetables, Grocery..."
+            onkeyup="searchProducts()">
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="navbar-right">
+
+        <!-- Wishlist -->
+
+        <div class="nav-icon">
+
+            <i class="fa-regular fa-heart"></i>
+
+        </div>
+
+        <!-- Cart -->
+
+        <div class="cart-wrapper"
+            onclick="window.location.href='cart.html'">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span id="cart-count" class="cart-badge">
+
+                0
+
+            </span>
+
+        </div>
+
+        <!-- User -->
+
+       <div class="user-box" onclick="toggleUserMenu()">
+
+    <div class="user-avatar">
+
+        <i class="fa-solid fa-user"></i>
+
+    </div>
+
+    <div class="user-details">
+
+    <span class="welcome-text">Hello,</span>
+
+    <span id="user-name">Manoj</span>
+
+</div>
+
+    <i class="fa-solid fa-chevron-down"></i>
+
+</div>
+
+        <div id="user-menu" class="user-menu">
+
+    <p onclick="window.location.href='profile.html'">
+        👤 My Profile
+    </p>
+
+    <p onclick="window.location.href='orders.html'">
+        📦 My Orders
+    </p>
+
+    <p onclick="window.location.href='wishlist.html'">
+        ❤️ Wishlist
+    </p>
+
+    <p onclick="window.location.href='address.html'">
+        🏠 My Addresses
+    </p>
+
+    <p onclick="window.location.href='notifications.html'">
+        🔔 Notifications
+    </p>
+
+    <hr>
+
+    <p onclick="logout()">
+        🚪 Logout
+    </p>
+
+</div>
+
+        <button
+
+            id="loginBtn"
+
+            onclick="window.location.href='login.html'">
+
+            Login
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="offer-badge">
+
+            🔥 Flat 50% OFF on Fresh Groceries
+
+        </span>
+
+        <h1>
+
+            Fresh Groceries
+
+            <br>
+
+            Delivered
+
+            <span>In Minutes</span>
+
+        </h1>
+
+        <p>
+
+            Farm fresh fruits, vegetables, dairy, groceries and daily essentials
+            delivered to your doorstep with the best prices.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="shop-btn">
+
+                Shop Now
+
+            </button>
+
+            <button class="explore-btn">
+
+                Explore Categories
+
+            </button>
+
+        </div>
+
+        <div class="hero-features">
+
+            <div>
+
+                🚚
+
+                <span>Free Delivery</span>
+
+            </div>
+
+            <div>
+
+                🥬
+
+                <span>Fresh Products</span>
+
+            </div>
+
+            <div>
+
+                💳
+
+                <span>Secure Payment</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img
+            id="slider"
+            src="images/Banner1.PNG"
+            alt="Banner">
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= TODAY'S DEALS ================= -->
+
+<section class="deals-section">
+
+    <div class="deals-header">
+
+        <div>
+
+            <h2>🔥 Today's Deals</h2>
+
+            <p>Limited Time Offers. Grab them before they're gone!</p>
+
+        </div>
+
+        <div class="countdown">
+
+            Ends In :
+            <span id="hours">12</span> :
+            <span id="minutes">45</span> :
+            <span id="seconds">30</span>
+        </div>
+
+    </div>
+
+    <div class="deal-cards">
+
+        <div class="deal-card">
+
+            <img src="images/apple.png">
+
+            <h3>Fresh Apples</h3>
+
+            <p>Flat 30% OFF</p>
+
+        </div>
+
+        <div class="deal-card">
+
+            <img src="images/mango.png">
+
+            <h3>Premium Mangoes</h3>
+
+            <p>Buy 1 Get 1</p>
+
+        </div>
+
+        <div class="deal-card">
+
+            <img src="images/carrot.png">
+
+            <h3>Organic Carrots</h3>
+
+            <p>25% OFF</p>
+
+        </div>
+
+        <div class="deal-card">
+
+            <img src="images/rice.png">
+
+            <h3>Basmati Rice</h3>
+
+            <p>Flat ₹100 OFF</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!--================ PROMOTIONAL OFFERS ================-->
+
+<section class="promo-section">
+
+    <div class="promo-card green">
+
+        <div>
+
+            <h2>Fresh Fruits</h2>
+
+            <p>Up to 30% OFF</p>
+
+            <button>Shop Now</button>
+
+        </div>
+
+        <img src="images/apple.png">
+
+    </div>
+
+    <div class="promo-card orange">
+
+        <div>
+
+            <h2>Vegetables</h2>
+
+            <p>Buy 2 Get 1 Free</p>
+
+            <button>Shop Now</button>
+
+        </div>
+
+        <img src="images/carrot.png">
+
+    </div>
+
+    <div class="promo-card blue">
+
+        <div>
+
+            <h2>Dairy Products</h2>
+
+            <p>Starting ₹49</p>
+
+            <button>Shop Now</button>
+
+        </div>
+
+        <img src="images/milk.png">
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= SHOP BY CATEGORY ================= -->
+
+<section class="category-section">
+
+    <h2 class="section-title">
+
+        Shop by Category
+
+    </h2>
+
+    <p class="section-subtitle">
+
+        Fresh products delivered directly from trusted farms and brands.
+
+    </p>
+
+    <div class="categories">
+
+        <div class="category-card"
+
+            onclick="filterCategory('all')">
+
+            <div class="category-icon">
+
+                🛒
+
+            </div>
+
+            <h3>All Products</h3>
+
+        </div>
+
+        <div class="category-card"
+
+            onclick="filterCategory('fruits')">
+
+            <div class="category-icon">
+
+                🍎
+
+            </div>
+
+            <h3>Fresh Fruits</h3>
+
+        </div>
+
+        <div class="category-card"
+
+            onclick="filterCategory('vegetables')">
+
+            <div class="category-icon">
+
+                🥕
+
+            </div>
+
+            <h3>Vegetables</h3>
+
+        </div>
+
+        <div class="category-card"
+
+            onclick="filterCategory('grains')">
+
+            <div class="category-icon">
+
+                🌾
+
+            </div>
+
+            <h3>Grains</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <div class="category-icon">
+
+                🥛
+
+            </div>
+
+            <h3>Dairy</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <div class="category-icon">
+
+                🍞
+
+            </div>
+
+            <h3>Bakery</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="why-us">
+
+    <h2 class="section-title">
+
+        Why Shop With FreshBasket?
+
+    </h2>
+
+    <p class="section-subtitle">
+
+        We bring freshness, quality and convenience directly to your doorstep.
+
+    </p>
+
+    <div class="why-container">
+
+        <div class="why-card">
+
+            <div class="why-icon">
+
+                🚚
+
+            </div>
+
+            <h3>
+
+                Fast Delivery
+
+            </h3>
+
+            <p>
+
+                Delivering groceries within hours across the city.
+
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <div class="why-icon">
+
+                🥬
+
+            </div>
+
+            <h3>
+
+                Farm Fresh
+
+            </h3>
+
+            <p>
+
+                Fresh vegetables and fruits sourced directly from farms.
+
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <div class="why-icon">
+
+                💳
+
+            </div>
+
+            <h3>
+
+                Secure Payment
+
+            </h3>
+
+            <p>
+
+                Multiple payment methods with complete transaction security.
+
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <div class="why-icon">
+
+                🔄
+
+            </div>
+
+            <h3>
+
+                Easy Returns
+
+            </h3>
+
+            <p>
+
+                Hassle-free returns and quick customer support.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="testimonial-section">
+
+    <h2 class="section-title">What Our Customers Say</h2>
+
+    <p class="section-subtitle">
+        Thousands of happy customers trust FreshBasket for their daily grocery needs.
+    </p>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <img src="images/user1.png" alt="Customer">
+
+            <h3>Rahul Sharma</h3>
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Excellent quality fruits and vegetables. Delivery was very fast and everything was fresh.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/user2.png" alt="Customer">
+
+            <h3>Priya Nair</h3>
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Best grocery website I've used. Easy ordering process and secure payment options.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/user3.png" alt="Customer">
+
+            <h3>Amit Verma</h3>
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Great discounts and quick customer support. Highly recommended for everyday shopping.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ================= WEBSITE STATS ================= -->
+
+<section class="stats-section">
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+
+            <h2>10K+</h2>
+
+            <p>Happy Customers</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>5K+</h2>
+
+            <p>Orders Delivered</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>1000+</h2>
+
+            <p>Products Available</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>99%</h2>
+
+            <p>Customer Satisfaction</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<!-- ================= FEATURED BRANDS ================= -->
+
+<section class="brands-section">
+
+    <h2 class="section-title">Trusted Brands</h2>
+
+    <p class="section-subtitle">
+        Shop products from India's most trusted brands.
+    </p>
+
+    <div class="brands-container">
+
+        <div class="brand-card">
+            <img src="images/amul.png" alt="Amul">
+        </div>
+
+        <div class="brand-card">
+            <img src="images/tata.png" alt="Tata">
+        </div>
+
+        <div class="brand-card">
+            <img src="images/aashirvaad.png" alt="Aashirvaad">
+        </div>
+
+        <div class="brand-card">
+            <img src="images/nestle.png" alt="Nestle">
+        </div>
+
+        <div class="brand-card">
+            <img src="images/parle.png" alt="Parle">
+        </div>
+
+        <div class="brand-card">
+            <img src="images/britannia.png" alt="Britannia">
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= PRODUCTS ================= -->
+<div class="products" id="products-container">
+
+</div>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+
+            <h2 class="footer-logo">
+
+                🛒 FreshBasket
+
+            </h2>
+
+            <p>
+
+                Fresh groceries delivered to your doorstep with quality,
+                affordability and fast delivery.
+
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Company</h3>
+
+            <a href="#">About Us</a>
+
+            <a href="#">Our Team</a>
+
+            <a href="#">Careers</a>
+
+            <a href="#">Blog</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Customer Care</h3>
+
+            <a href="#">Help Center</a>
+
+            <a href="#">Track Order</a>
+
+            <a href="#">Returns</a>
+
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <a href="#">Fruits</a>
+
+            <a href="#">Vegetables</a>
+
+            <a href="#">Groceries</a>
+
+            <a href="#">Dairy</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>📞 +91 9876543210</p>
+
+            <p>📧 support@freshbasket.com</p>
+
+            <p>📍 Bengaluru, Karnataka</p>
+
+        </div>
+
+    </div>
+
+    <!-- Newsletter -->
+
+    <div class="newsletter">
+
+        <h2>
+
+            Subscribe to our Newsletter
+
+        </h2>
+
+        <p>
+
+            Get the latest offers and exclusive discounts directly in your inbox.
+
+        </p>
+
+        <div class="newsletter-box">
+
+            <input
+
+                type="email"
+
+                placeholder="Enter your email">
+
+            <button>
+
+                Subscribe
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+
+    <div class="footer-bottom">
+
+        <div>
+
+            © 2026 FreshBasket. All Rights Reserved.
+
+        </div>
+
+        <div class="payment-icons">
+
+            💳 Visa &nbsp;
+
+            💳 Mastercard &nbsp;
+
+            💸 UPI &nbsp;
+
+            💵 Cash on Delivery
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= FLOATING CART ================= -->
+<div class="floating-cart" onclick="window.location.href='cart.html'">
+    🛒
+</div>
+
+
+
+<!-- ================= JS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="js/auth.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

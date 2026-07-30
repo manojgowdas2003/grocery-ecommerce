@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Login - Grocery Store</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="left">
+
+        <h1>🛒 Grocery Store</h1>
+
+        <p>
+
+            Freshness Delivered <br>
+
+            Happiness Guaranteed
+
+        </p>
+
+        <br>
+
+        <h3>
+
+            Welcome Back!
+
+        </h3>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right">
+
+        <div class="form-box">
+
+            <h2>Login</h2>
+
+            <div class="input-group">
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    autocomplete="email">
+
+            </div>
+
+            <div class="input-group" style="position:relative;">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    autocomplete="current-password">
+
+                <i
+                    class="fa-solid fa-eye"
+                    onclick="togglePassword()"
+                    style="
+                    position:absolute;
+                    right:15px;
+                    top:16px;
+                    cursor:pointer;">
+                </i>
+
+            </div>
+
+            <div
+            style="
+            display:flex;
+            justify-content:space-between;
+            margin-bottom:20px;
+            font-size:14px;">
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Remember Me
+
+                </label>
+
+                <a href="#"
+                style="
+                color:#84c225;
+                text-decoration:none;">
+
+                    Forgot Password?
+
+                </a>
+
+            </div>
+
+            <button
+                class="btn"
+                onclick="login()">
+
+                Login
+
+            </button>
+
+            <div class="bottom-text">
+
+                Don't have an account?
+
+                <a href="register.html">
+
+                    Register
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="js/auth.js"></script>
+<script>
+
+function togglePassword(){
+
+    let pass=document.getElementById("password");
+
+    if(pass.type==="password"){
+
+        pass.type="text";
+
+    }else{
+
+        pass.type="password";
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>

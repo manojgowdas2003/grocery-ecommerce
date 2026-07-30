@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | FreshBasket</title>
+
+    <link rel="stylesheet" href="./css/cart.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<div class="cart-header">
+
+    <div>
+
+        <h1>Shopping Cart</h1>
+
+        <p>Review your items before checkout</p>
+
+    </div>
+
+    <a href="index.html" class="continue-shopping">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Continue Shopping
+
+    </a>
+
+</div>
+
+<!-- ================= MAIN LAYOUT ================= -->
+
+<div class="cart-layout">
+
+    <!-- LEFT -->
+
+    <div class="cart-left">
+
+        <div class="delivery-banner">
+
+            🚚 Free Delivery on Orders Above ₹499
+
+        </div>
+
+        <div id="cart-items" class="cart-container"></div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="cart-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+
+            <span>Subtotal</span>
+
+            <span id="subtotal">₹0</span>
+
+        </div>
+
+        <div class="summary-row">
+
+            <span>Delivery</span>
+
+            <span id="delivery-charge">FREE</span>
+
+        </div>
+
+        <div class="summary-row">
+
+            <span>Discount</span>
+
+            <span class="discount">- ₹0</span>
+
+        </div>
+
+        <hr>
+
+        <div class="summary-total">
+
+            <span>Total</span>
+
+            <span id="total">₹0</span>
+
+        </div>
+
+        <!-- Coupon -->
+
+        <div class="coupon-box">
+
+            <input
+                type="text"
+                placeholder="Coupon Code">
+
+            <button>
+
+                Apply
+
+            </button>
+
+        </div>
+
+        <button
+            class="checkout-btn"
+            onclick="checkout()">
+
+            <i class="fa-solid fa-lock"></i>
+
+            Secure Checkout
+
+        </button>
+
+        <button
+            class="clear-btn"
+            onclick="clearCart()">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Clear Cart
+
+        </button>
+
+        <div class="secure-box">
+
+            ✅ Secure Payment
+
+            <br><br>
+
+            🚚 Fast Delivery
+
+            <br><br>
+
+            🔄 Easy Returns
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
